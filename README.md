@@ -109,9 +109,11 @@ que el sistema sea preciso para usuarios reales.
 
 ## Evidencia del proceso
 
-Por indicación, este repositorio no incluye capturas de pantalla. El proceso
-queda documentado en las secciones anteriores y la salida de ejemplo permite
-identificar el resultado esperado al ejecutar el programa.
+La siguiente captura, proporcionada para este proyecto, muestra el archivo
+abierto en VS Code y la ejecución del programa en la terminal, incluyendo la
+exactitud y los productos recomendados:
+
+![Código y ejecución del sistema de recomendaciones](capturas/recommendation_system.png)
 
 ## Publicar y compartir el repositorio
 
@@ -123,7 +125,7 @@ Para agregar los archivos del proyecto, crear un commit y subirlo a la rama
 actual, usa:
 
 ```bash
-git add README.md recommendation_system.py enlace_repositorio.txt
+git add README.md recommendation_system.py enlace_repositorio.txt capturas/recommendation_system.png
 git commit -m "Documenta sistema de recomendacion de productos"
 git push -u origin main
 ```
