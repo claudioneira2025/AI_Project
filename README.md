@@ -107,22 +107,11 @@ Este resultado de prueba es ilustrativo: el catálogo es pequeño y sus etiqueta
 se inventaron para el ejercicio, por lo que un porcentaje alto no demuestra
 que el sistema sea preciso para usuarios reales.
 
-## Capturas de pantalla para la evidencia
+## Evidencia del proceso
 
-Para documentar visualmente el proceso antes de la entrega:
-
-1. Captura el editor con `recommendation_system.py` abierto y visible.
-2. Captura la terminal después de ejecutar `python recommendation_system.py`,
-   procurando que se vean la exactitud y la tabla de recomendaciones.
-3. Guarda las imágenes dentro de una carpeta `capturas/` en la raíz y enlázalas
-   aquí con Markdown, por ejemplo:
-
-   ```markdown
-   ![Ejecución del programa](capturas/ejecucion.png)
-   ```
-
-Las capturas deben ser imágenes reales de la ejecución local; no se deben
-confundir con la salida de ejemplo escrita en este documento.
+Por indicación, este repositorio no incluye capturas de pantalla. El proceso
+queda documentado en las secciones anteriores y la salida de ejemplo permite
+identificar el resultado esperado al ejecutar el programa.
 
 ## Publicar y compartir el repositorio
 
